@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream Travel — Incredible India</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / HERO ===== -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Incredible India</h1>
+      <p class="hero-subtitle">Discover the beauty of Bharat</p>
+      <p class="hero-desc">
+        From the snow-capped Himalayas to golden beaches, ancient temples to royal palaces —
+        India is a land of wonders that leaves every traveller speechless.
+      </p>
+      <button class="wish-btn" onclick="showWish()">🌍 Discover India </button>
+      <div class="toast" id="toast">🎉🌍 Your adventure begins now!</div>
+    </div>
+  </header>
+
+  <!-- ===== PLACE 1 — TAJ MAHAL ===== -->
+  <section class="place-section bg-light">
+    <div class="place-container">
+
+      <div class="place-img-wrap">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg/1280px-Taj_Mahal%2C_Agra%2C_India_edit3.jpg"
+          alt="Taj Mahal in Agra, India"
+          class="place-img"/>
+      </div>
+
+      <div class="place-info">
+        <span class="place-tag">🏛️ Agra, Uttar Pradesh</span>
+        <h2 class="place-name">Taj Mahal</h2>
+        <p class="place-desc">
+          One of the Seven Wonders of the World, the Taj Mahal is a white-marble
+          masterpiece built by Mughal Emperor Shah Jahan in memory of his beloved
+          wife Mumtaz Mahal. Its shimmering domes and reflecting pools make it
+          the most iconic symbol of eternal love and Mughal architecture.
+        </p>
+        <div class="place-facts">
+          <div class="fact"><span>📍</span><strong>Location:</strong> Agra, Uttar Pradesh</div>
+          <div class="fact"><span>🕐</span><strong>Built:</strong> 1632 – 1653 AD</div>
+          <div class="fact"><span>🌡️</span><strong>Best time to visit:</strong> October – March</div>
+        </div>
+        <a href="https://en.wikipedia.org/wiki/Taj_Mahal" target="_blank" class="place-link">Learn More →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PLACE 2 — KERALA BACKWATERS ===== -->
+  <section class="place-section bg-green">
+    <div class="place-container reverse">
+
+      <div class="place-img-wrap">
+        <img
+          src="https://www.keralatourism.org/images/destination/large/aquatourism_in_kottayam20131107114930_247_2.jpg"
+          alt="Kerala Backwaters"
+          class="place-img"/>
+      </div>
+
+      <div class="place-info">
+        <span class="place-tag">🌿 Alleppey, Kerala</span>
+        <h2 class="place-name">Kerala Backwaters</h2>
+        <p class="place-desc">
+          Kerala's backwaters are a serene network of lakes, rivers, and canals
+          running parallel to the Arabian Sea coast. Gliding through lush paddy
+          fields, coconut groves, and quiet villages on a traditional houseboat
+          is one of India's most peaceful and magical experiences.
+        </p>
+        <div class="place-facts">
+          <div class="fact"><span>📍</span><strong>Location:</strong> Alleppey, Kerala</div>
+          <div class="fact"><span>🚢</span><strong>Must-do:</strong> Houseboat cruise</div>
+          <div class="fact"><span>🌡️</span><strong>Best time to visit:</strong> September – March</div>
+        </div>
+        <a href="https://en.wikipedia.org/wiki/Kerala_backwaters" target="_blank" class="place-link">Learn More →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PLACE 3 — JAIPUR ===== -->
+  <section class="place-section bg-light">
+    <div class="place-container">
+
+      <div class="place-img-wrap">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/330px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg"
+          alt="Hawa Mahal, Jaipur"
+          class="place-img" />
+      </div>
+
+      <div class="place-info">
+        <span class="place-tag">🏰 Jaipur, Rajasthan</span>
+        <h2 class="place-name">Jaipur — The Pink City</h2>
+        <p class="place-desc">
+          Jaipur, capital of Rajasthan, is a royal city famed for its stunning
+          pink-painted palaces, grand forts, and vibrant bazaars. Visit the
+          iconic Hawa Mahal (Palace of Winds), the majestic Amber Fort, and the
+          City Palace. Jaipur is part of India's famous Golden Triangle tour.
+        </p>
+        <div class="place-facts">
+          <div class="fact"><span>📍</span><strong>Location:</strong> Jaipur, Rajasthan</div>
+          <div class="fact"><span>🎨</span><strong>Famous for:</strong> Pink buildings &amp; forts</div>
+          <div class="fact"><span>🌡️</span><strong>Best time to visit:</strong> October – February</div>
+        </div>
+        <a href="https://en.wikipedia.org/wiki/Jaipur" target="_blank" class="place-link">Learn More →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PLACE 4 — VARANASI ===== -->
+  <section class="place-section bg-warm">
+    <div class="place-container reverse">
+
+      <div class="place-img-wrap">
+        <img
+          src="https://www.andbeyond.com/wp-content/uploads/sites/5/iStock_000058485880_XXXLarge.jpg"
+          alt="Ghats of Varanasi"
+          class="place-img"/>
+      </div>
+
+      <div class="place-info">
+        <span class="place-tag">🪔 Varanasi, Uttar Pradesh</span>
+        <h2 class="place-name">Varanasi — City of Light</h2>
+        <p class="place-desc">
+          One of the world's oldest living cities, Varanasi sits on the sacred
+          banks of the river Ganga. Its ancient ghats, the magnificent evening
+          Ganga Aarti ceremony, and thousands of years of spiritual tradition
+          make it the holiest city in India — a timeless place of faith and culture.
+        </p>
+        <div class="place-facts">
+          <div class="fact"><span>📍</span><strong>Location:</strong> Varanasi, Uttar Pradesh</div>
+          <div class="fact"><span>🙏</span><strong>Famous for:</strong> Ganga Aarti &amp; Ghats</div>
+          <div class="fact"><span>🌡️</span><strong>Best time to visit:</strong> October – March</div>
+        </div>
+        <a href="https://en.wikipedia.org/wiki/Varanasi" target="_blank" class="place-link">Learn More →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== JS BUTTON SECTION ===== -->
+  <section class="btn-section">
+    <h2>Ready to Explore India? 🗺️</h2>
+    <p>Click the button — let the adventure begin!</p>
+    <button class="big-btn" onclick="goToSite()"> 🎒 Plan My Trip </button>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>🇮🇳 Incredible India · Built with HTML, CSS & JavaScript · Task 1 – Basics of Web Development</p>
+    <div class="footer-links">
+      <a href="https://www.incredibleindia.gov.in" target="_blank">Incredible India ↗</a>
+      <a href="https://en.wikipedia.org/wiki/Tourism_in_India" target="_blank">Tourism Wiki ↗</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
